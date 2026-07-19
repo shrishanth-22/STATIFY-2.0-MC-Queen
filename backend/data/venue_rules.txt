@@ -1,0 +1,14 @@
+M. Chinnaswamy Stadium venue analysis:
+Boundary size: extremely small (55-60 meters on square boundaries, 65 meters straight).
+Pitch behavior: Flat wicket composed of red soil, providing minimal assistance to spin or slow bowling. Fast outfield. High altitude (Bengaluru is 900m above sea level) reduces air resistance, making it much easier for batsmen to hit sixes.
+Tactical impact: Winning captain almost always chooses to bowl first. Teams batting second succeed 60% of the time due to dew factor and easy chasing. Top-order batsmen are high-value selections.
+
+Eden Gardens venue analysis:
+Boundary size: standard (65-70 meters).
+Pitch behavior: Traditional green top that supports fast seamers in the first innings. Excellent carry and bounce. Outfield is lightning quick. Dew factor is very prominent in night matches.
+Tactical impact: Back swing bowlers early on. Wicket gets easier to bat on in the second innings as dew settles.
+
+Strikers (Opponent) team analysis:
+Top order batsmen have historical weaknesses playing left-arm fast bowlers in swing conditions.
+Middle-order batsmen struggle against quality wrist spin (leg-spin/chinaman bowlers) on flat tracks.
+Key players are prone to playing high-risk shots against short-ball strategies.
